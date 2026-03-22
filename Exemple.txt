@@ -1,0 +1,605 @@
+Voici un plan détaillé et un exemple de code HTML/CSS pour un portfolio esthétique et avancé, inspiré de la structure de votre image. Ce design mettra en valeur votre parcours, compétences, stages, projets et documents professionnels.
+
+---
+
+## **Plan du Portfolio**
+
+### **1. Accueil**
+- Présentation succincte (nom, titre professionnel, photo professionnelle)
+- Une phrase d’accroche ou une citation inspirante
+- Bouton de téléchargement du CV en PDF
+
+### **2. Votre Parcours**
+- Chronologie visuelle (timeline) de votre parcours académique et professionnel
+- Diplômes, certifications, formations
+
+### **3. Vos Compétences**
+- Liste visuelle des compétences techniques et transversales
+- Barres de progression ou icônes pour illustrer le niveau de maîtrise
+
+### **4. Les Stages (ou Entreprise)**
+#### **Détails sur l’entreprise**
+- **Identification**
+  - Dénomination, adresse, forme juridique, taille, effectif, secteur d’activité
+- **Historique**
+  - Brève histoire de l’entreprise
+- **RGPD**
+  - Mention des pratiques RGPD de l’entreprise
+- **Orientations Stratégiques**
+  - Objectifs et vision de l’entreprise
+- **RSE (Responsabilité Sociétale des Entreprises)**
+  - Actions RSE mises en place
+- **SWOT**
+  - Analyse SWOT de l’entreprise (Forces, Faiblesses, Opportunités, Menaces)
+
+#### **Les missions techniques effectuées en stage**
+- Vos missions et tâches
+- Vos difficultés rencontrées
+- Vos compétences apprises
+- Conclusion sur l’expérience
+
+### **5. Vos Projets Techniques**
+- Projets académiques et personnels
+- Description, technologies utilisées, résultats obtenus
+- Liens vers des démonstrations ou dépôts GitHub
+
+### **6. Tableau de Synthèse (PDF)**
+- Lien de téléchargement d’un tableau récapitulatif de vos compétences et expériences
+
+### **7. CV (PDF)**
+- Lien de téléchargement de votre CV
+
+### **8. Conclusion sur les Acquis**
+- Bilan de vos apprentissages et perspectives professionnelles
+
+---
+
+## **Code HTML/CSS pour le Portfolio**
+
+### **Structure des fichiers**
+- `index.html` : Page principale
+- `styles.css` : Feuille de style CSS
+- `images/` : Dossier pour les images
+
+---
+
+### **Code HTML (`index.html`)**
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meir Assayah - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Barre de navigation latérale -->
+    <nav class="sidebar">
+        <ul>
+            <li><a href="#accueil"><i class="fas fa-home"></i> Accueil</a></li>
+            <li><a href="#parcours"><i class="fas fa-road"></i> Parcours</a></li>
+            <li><a href="#competences"><i class="fas fa-star"></i> Compétences</a></li>
+            <li><a href="#stages"><i class="fas fa-briefcase"></i> Stages</a></li>
+            <li><a href="#projets"><i class="fas fa-project-diagram"></i> Projets</a></li>
+            <li><a href="#cv"><i class="fas fa-file-pdf"></i> CV</a></li>
+            <li><a href="#conclusion"><i class="fas fa-flag-checkered"></i> Conclusion</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main>
+        <!-- Section Accueil -->
+        <section id="accueil" class="section">
+            <h1>Meir Assayah</h1>
+            <p class="sous-titre">Développeur Full Stack / Designer UX</p>
+            <img src="images/photo-profil.jpg" alt="Photo de profil" class="photo-profil">
+            <a href="documents/cv-meir-assayah.pdf" class="btn" download>Télécharger mon CV</a>
+        </section>
+
+        <!-- Section Parcours -->
+        <section id="parcours" class="section">
+            <h2>Mon Parcours</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>2022 - 2024</h3>
+                    <p>Master en Informatique - Université Paris 1</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>2020 - 2022</h3>
+                    <p>Licence en Développement Web - Université Lyon 2</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Compétences -->
+        <section id="competences" class="section">
+            <h2>Mes Compétences</h2>
+            <div class="competences-container">
+                <div class="competence">
+                    <i class="fab fa-html5"></i>
+                    <p>HTML5</p>
+                    <div class="barre-competence" style="width: 90%;"></div>
+                </div>
+                <div class="competence">
+                    <i class="fab fa-css3-alt"></i>
+                    <p>CSS3</p>
+                    <div class="barre-competence" style="width: 85%;"></div>
+                </div>
+                <div class="competence">
+                    <i class="fab fa-js"></i>
+                    <p>JavaScript</p>
+                    <div class="barre-competence" style="width: 80%;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Stages -->
+        <section id="stages" class="section">
+            <h2>Mes Stages</h2>
+            <div class="stage">
+                <h3>Stage chez TechCorp (2023)</h3>
+                <div class="stage-details">
+                    <h4>Identification</h4>
+                    <ul>
+                        <li><strong>Dénomination:</strong> TechCorp</li>
+                        <li><strong>Adresse:</strong> 123 Rue de Paris, 75000 Paris</li>
+                        <li><strong>Forme juridique:</strong> SAS</li>
+                        <li><strong>Taille:</strong> Grande entreprise</li>
+                        <li><strong>Effectif:</strong> 500+</li>
+                        <li><strong>Secteur d’activité:</strong> Technologie</li>
+                    </ul>
+                    <h4>Historique</h4>
+                    <p>TechCorp est un leader dans le domaine de l'innovation technologique depuis 2010.</p>
+                    <h4>RGPD</h4>
+                    <p>L'entreprise respecte les normes RGPD pour la protection des données.</p>
+                    <h4>Orientations Stratégiques</h4>
+                    <p>Développement de solutions durables et innovantes.</p>
+                    <h4>RSE</h4>
+                    <p>Engagement fort dans la réduction de l'empreinte carbone.</p>
+                    <h4>SWOT</h4>
+                    <p><strong>Forces:</strong> Innovation, expertise technique</p>
+                    <p><strong>Faiblesses:</strong> Concurrence accrue</p>
+                    <p><strong>Opportunités:</strong> Marché en croissance</p>
+                    <p><strong>Menaces:</strong> Réglementations strictes</p>
+                </div>
+                <div class="stage-missions">
+                    <h4>Mes Missions</h4>
+                    <ul>
+                        <li>Développement d'une application web</li>
+                        <li>Optimisation des performances</li>
+                        <li>Collaboration avec l'équipe design</li>
+                    </ul>
+                    <h4>Difficultés</h4>
+                    <p>Gestion des délais serrés et adaptation aux nouvelles technologies.</p>
+                    <h4>Compétences Apprises</h4>
+                    <p>Maîtrise de React et amélioration des compétences en gestion de projet.</p>
+                    <h4>Conclusion</h4>
+                    <p>Une expérience enrichissante qui a renforcé mes compétences techniques et relationnelles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section id="projets" class="section">
+            <h2>Mes Projets</h2>
+            <div class="projet">
+                <h3>Projet 1 : Site E-commerce</h3>
+                <p>Développement d'un site e-commerce avec Node.js et MongoDB.</p>
+                <a href="https://github.com/meir-assayah/projet-ecommerce" target="_blank">Voir sur GitHub</a>
+            </div>
+            <div class="projet">
+                <h3>Projet 2 : Application Mobile</h3>
+                <p>Création d'une application mobile avec React Native.</p>
+                <a href="https://github.com/meir-assayah/app-mobile" target="_blank">Voir sur GitHub</a>
+            </div>
+        </section>
+
+        <!-- Section CV -->
+        <section id="cv" class="section">
+            <h2>Mon CV</h2>
+            <p>Téléchargez mon CV pour plus de détails sur mon parcours et mes compétences.</p>
+            <a href="documents/cv-meir-assayah.pdf" class="btn" download>Télécharger mon CV</a>
+        </section>
+
+        <!-- Section Conclusion -->
+        <section id="conclusion" class="section">
+            <h2>Conclusion</h2>
+            <p>Mon parcours m'a permis d'acquérir des compétences variées et de me spécialiser dans le développement web et la gestion de projet. Je suis désormais prêt à relever de nouveaux défis professionnels.</p>
+        </section>
+    </main>
+</body>
+</html>
+```
+
+---
+
+### **Code CSS (`styles.css`)**
+```css
+/* Réinitialisation des marges et padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Style général du corps de la page */
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+}
+
+/* Barre de navigation latérale */
+.sidebar {
+    width: 250px;
+    background-color: #1a1a2e;
+    color: #fff;
+    padding: 20px 0;
+    position: fixed;
+    height: 100vh;
+    z-index: 1000;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 15px 20px;
+    border-bottom: 1px solid #333;
+}
+
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar ul li a i {
+    margin-right: 10px;
+}
+
+.sidebar ul li a:hover {
+    color: #4cc9f0;
+}
+
+/* Contenu principal */
+main {
+    margin-left: 250px;
+    padding: 20px;
+    width: calc(100% - 250px);
+}
+
+/* Style des sections */
+.section {
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.section h1, .section h2 {
+    color: #1a1a2e;
+    margin-bottom: 20px;
+}
+
+.section h1 {
+    font-size: 2.5em;
+}
+
+.section h2 {
+    font-size: 2em;
+    border-bottom: 2px solid #4cc9f0;
+    padding-bottom: 10px;
+}
+
+/* Style de la section Accueil */
+#accueil {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#accueil h1 {
+    margin-bottom: 10px;
+}
+
+.sous-titre {
+    color: #4cc9f0;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.photo-profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 20px auto;
+    display: block;
+    border: 5px solid #4cc9f0;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #4cc9f0;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #3aa8d1;
+}
+
+/* Style de la section Parcours */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    width: 2px;
+    background-color: #4cc9f0;
+    top: 0;
+    bottom: 0;
+    left: 50px;
+}
+
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: #4cc9f0;
+    border-radius: 50%;
+    left: 40px;
+    top: 15px;
+}
+
+/* Style de la section Compétences */
+.competences-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.competence {
+    width: 30%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.competence i {
+    font-size: 3em;
+    color: #4cc9f0;
+    margin-bottom: 10px;
+}
+
+.barre-competence {
+    height: 10px;
+    background-color: #4cc9f0;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Style de la section Stages */
+.stage {
+    margin-bottom: 30px;
+}
+
+.stage-details, .stage-missions {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.stage-details h4, .stage-missions h4 {
+    color: #4cc9f0;
+    margin-bottom: 10px;
+}
+
+/* Style de la section Projets */
+.projet {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.projet h3 {
+    color: #4cc9f0;
+    margin-bottom: 10px;
+}
+
+.projet a {
+    color: #4cc9f0;
+    text-decoration: none;
+}
+
+.projet a:hover {
+    text-decoration: underline;
+}
+```
+
+---
+
+## **Comment utiliser ce code ?**
+1. Créez un dossier pour votre projet.
+2. Ajoutez les fichiers `index.html` et `styles.css`.
+3. Créez un dossier `images/` pour vos images et un dossier `documents/` pour vos PDF.
+4. Personnalisez le contenu avec vos informations.
+5. Ouvrez `index.html` dans un navigateur pour voir le résultat.
+
+---
+**Besoin d’ajuster certains éléments ou d’ajouter des fonctionnalités spécifiques ?** Dites-moi ce que vous souhaitez modifier ou approfondir ! Pas de problème, Meir ! Je vais te guider **étape par étape** pour mettre ton portfolio en ligne avec **GitHub Pages**. Même si tu débutes, ce guide est conçu pour que tu puisses suivre sans difficulté.
+
+---
+
+## **Étape 1 : Préparer ton projet localement**
+1. **Crée un dossier** pour ton portfolio sur ton ordinateur (par exemple : `mon-portfolio`).
+2. **Place-y** les fichiers suivants :
+   - `index.html` (le code HTML que je t’ai fourni)
+   - `styles.css` (le code CSS que je t’ai fourni)
+   - Un dossier `images/` (pour tes images, comme ta photo de profil)
+   - Un dossier `documents/` (pour ton CV en PDF et ton tableau de synthèse)
+
+---
+
+## **Étape 2 : Créer un compte GitHub (si ce n’est pas déjà fait)**
+1. Va sur [github.com](https://github.com) et **inscris-toi** si tu n’as pas encore de compte.
+2. **Connecte-toi** à ton compte.
+
+---
+
+## **Étape 3 : Créer un nouveau dépôt (repository) pour ton portfolio**
+1. Clique sur le bouton **+** en haut à droite, puis sélectionne **"New repository"**.
+2. **Nomme ton dépôt** comme suit :
+   - **`ton-nom-d-utilisateur-github.github.io`**
+   - *(Remplace `ton-nom-d-utilisateur-github` par ton vrai nom d’utilisateur GitHub, par exemple : `meir-assayah.github.io`)*
+3. **Choisis** :
+   - **Public** (pour que tout le monde puisse voir ton portfolio)
+   - **Ne coche pas** "Initialize this repository with a README"
+4. Clique sur **"Create repository"**.
+
+---
+
+## **Étape 4 : Télécharger et installer Git (si ce n’est pas déjà fait)**
+1. Télécharge **Git** depuis [git-scm.com](https://git-scm.com/downloads) et installe-le.
+2. **Ouvre un terminal** (ou Git Bash sur Windows) et vérifie que Git est installé en tapant :
+   ```bash
+   git --version
+   ```
+   *(Tu devrais voir un numéro de version, comme `git version 2.34.1`.)*
+
+---
+
+## **Étape 5 : Lier ton projet local à GitHub**
+1. **Ouvre un terminal** et place-toi dans le dossier de ton portfolio avec la commande :
+   ```bash
+   cd chemin/vers/ton/dossier/mon-portfolio
+   ```
+   *(Remplace `chemin/vers/ton/dossier/mon-portfolio` par le chemin réel de ton dossier.)*
+
+2. **Initialise Git** dans ton dossier :
+   ```bash
+   git init
+   ```
+
+3. **Ajoute tes fichiers** à Git :
+   ```bash
+   git add .
+   ```
+
+4. **Fais un premier commit** (sauvegarde locale) :
+   ```bash
+   git commit -m "Premier commit : ajout du portfolio"
+   ```
+
+5. **Lie ton projet local à ton dépôt GitHub** :
+   ```bash
+   git remote add origin https://github.com/ton-nom-d-utilisateur-github/ton-nom-d-utilisateur-github.github.io.git
+   ```
+   *(Remplace `ton-nom-d-utilisateur-github` par ton vrai nom d’utilisateur GitHub.)*
+
+6. **Envoie tes fichiers sur GitHub** :
+   ```bash
+   git push -u origin main
+   ```
+   *(Si tu as une erreur, essaie `git push -u origin master` à la place.)*
+
+---
+
+## **Étape 6 : Activer GitHub Pages**
+1. Retourne sur **ton dépôt GitHub** (`ton-nom-d-utilisateur-github.github.io`).
+2. Clique sur l’onglet **"Settings"** (en haut à droite).
+3. Dans la barre latérale de gauche, clique sur **"Pages"**.
+4. Sous **"Source"**, sélectionne :
+   - **Branch : `main`** (ou `master` si tu as utilisé cette branche)
+   - **Dossier : `/ (root)`**
+5. Clique sur **"Save"**.
+6. **Attends quelques minutes** (GitHub Pages peut mettre jusqu’à 5 minutes pour se mettre à jour).
+
+---
+
+## **Étape 7 : Accéder à ton portfolio en ligne**
+1. Une fois GitHub Pages activé, ton portfolio sera accessible à l’adresse :
+   **`https://ton-nom-d-utilisateur-github.github.io`**
+   *(Remplace `ton-nom-d-utilisateur-github` par ton vrai nom d’utilisateur GitHub.)*
+
+2. **Ouvre cette URL dans ton navigateur** pour vérifier que tout fonctionne.
+
+---
+
+## **Étape 8 : Mettre à jour ton portfolio**
+Si tu modifies ton portfolio localement (par exemple, tu ajoutes un projet ou tu changes une photo) :
+1. **Ouvre un terminal** dans ton dossier.
+2. Ajoute les modifications :
+   ```bash
+   git add .
+   ```
+3. Fais un commit :
+   ```bash
+   git commit -m "Description des modifications"
+   ```
+4. Envoie les modifications sur GitHub :
+   ```bash
+   git push
+   ```
+5. **Attends quelques minutes** et rafraîchis ton site pour voir les changements.
+
+---
+
+## **Résumé des commandes Git utiles**
+| Commande | Description |
+|----------|-------------|
+| `git init` | Initialise un dépôt Git dans ton dossier. |
+| `git add .` | Ajoute tous les fichiers modifiés à Git. |
+| `git commit -m "message"` | Sauvegarde les modifications localement. |
+| `git remote add origin URL` | Lie ton projet local à ton dépôt GitHub. |
+| `git push` | Envoie tes modifications sur GitHub. |
+
+---
+
+## **Problèmes courants et solutions**
+### **1. GitHub Pages ne s’affiche pas**
+- **Vérifie** que ton dépôt s’appelle bien `ton-nom-d-utilisateur-github.github.io`.
+- **Vérifie** que tu as bien sélectionné la branche `main` (ou `master`) dans les paramètres de GitHub Pages.
+- **Attends 5 minutes** : GitHub Pages peut mettre un peu de temps à se mettre à jour.
+
+### **2. Erreur lors du `git push`**
+- Si tu as une erreur comme `failed to push some refs`, essaie :
+  ```bash
+  git pull origin main --rebase
+  git push -u origin main
+  ```
+
+### **3. Mon site n’affiche pas les images ou le CSS**
+- **Vérifie** que les chemins dans ton code HTML sont corrects (par exemple : `images/photo-profil.jpg`).
+- **Vérifie** que les dossiers `images/` et `documents/` existent bien dans ton dépôt GitHub.
+
+---
+
+## **Félicitations !**
+Ton portfolio est maintenant en ligne et accessible à tous. Tu peux partager le lien `https://ton-nom-d-utilisateur-github.github.io` sur ton CV, LinkedIn, ou par email.
+
+---
+**Besoin d’aide pour une étape en particulier ?** Dis-moi où tu bloques, et je t’expliquerai en détail ! 😊

@@ -1,0 +1,258 @@
+/* Réinitialisation des marges et padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Style général du corps de la page */
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+}
+
+/* Barre de navigation latérale */
+.sidebar {
+    width: 250px;
+    background-color: #1a1a2e;
+    color: #fff;
+    padding: 20px 0;
+    position: fixed;
+    height: 100vh;
+    z-index: 1000;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 15px 20px;
+    border-bottom: 1px solid #333;
+}
+
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar ul li a i {
+    margin-right: 10px;
+}
+
+.sidebar ul li a:hover {
+    color: #4cc9f0;
+}
+
+/* Contenu principal */
+main {
+    margin-left: 250px;
+    padding: 20px;
+    width: calc(100% - 250px);
+}
+
+/* Style des sections */
+.section {
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.section h1, .section h2 {
+    color: #1a1a2e;
+    margin-bottom: 20px;
+}
+
+.section h1 {
+    font-size: 2.5em;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2em;
+    border-bottom: 2px solid #4cc9f0;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* Style de la section Accueil */
+#accueil {
+    text-align: center;
+    padding: 60px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.accueil-content {
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Solution ultra-simple pour la photo de profil */
+.photo-profil {
+    display: block;
+    max-width: 200px;
+    height: auto;
+    margin: 20px auto;
+}
+
+/* Style de la section Parcours */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    width: 2px;
+    background-color: #4cc9f0;
+    top: 0;
+    bottom: 0;
+    left: 15px;
+}
+
+.timeline-item {
+    padding: 10px 0 10px 40px;
+    position: relative;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: #4cc9f0;
+    border-radius: 50%;
+    left: 0;
+    top: 15px;
+}
+
+/* Style de la section Compétences */
+.competences-main-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.competence-category {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.competence-category-title {
+    color: #4cc9f0;
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #4cc9f0;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.competence-description {
+    margin-left: 20px;
+}
+
+/* Style des barres de compétences */
+.competences-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.competence {
+    width: 30%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.competence i {
+    font-size: 3em;
+    color: #4cc9f0;
+    margin-bottom: 10px;
+}
+
+.barre-competence {
+    height: 10px;
+    background-color: #4cc9f0;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Style de la section Stages */
+.stage {
+    margin-bottom: 30px;
+}
+
+.stage-details, .stage-missions {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.stage-details h4, .stage-missions h4 {
+    color: #4cc9f0;
+    margin-bottom: 10px;
+}
+
+/* Style de la section Projets */
+.projet {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.projet h3 {
+    color: #4cc9f0;
+    margin-bottom: 10px;
+}
+
+.projet a {
+    color: #4cc9f0;
+    text-decoration: none;
+}
+
+.projet a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    main {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .competences-container {
+        flex-direction: column;
+    }
+
+    .competence {
+        width: 100%;
+    }
+}
